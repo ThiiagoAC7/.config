@@ -11,7 +11,7 @@ export PATH=$PATH:~/zig/
 export PATH=$PATH:$(go env GOPATH)/bin
 
 export PATH="/home/thiago/.pixi/bin:$PATH"
-export PATH="$HOME/.pixi/envs/python/bin:$PATH"
+# export PATH="$HOME/.pixi/envs/python/bin:$PATH"
 
 # sudo permission to nvim 
 export SUDO_EDITOR="nvim"
@@ -42,6 +42,8 @@ plugins=(git
          )
 
 bindkey '^y' autosuggest-accept
+
+DISABLE_AUTO_TITLE="true"
 
 source $ZSH/oh-my-zsh.sh
 
@@ -85,9 +87,6 @@ for file in $HOME/.dotfiles/zsh/functions/*.zsh; do
   [ -f "$file" ] && source "$file"
 done
 
-starship_precmd_user_func="set_win_title"
-
-
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
@@ -99,3 +98,13 @@ export PATH=/home/thiago/.opencode/bin:$PATH
 
 # Added by Antigravity CLI installer
 export PATH="/home/thiago/.local/bin:$PATH"
+
+# bun completions
+[ -s "/home/thiago/.bun/_bun" ] && source "/home/thiago/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+export PATH="/home/thiago/.bend/bin:$PATH"
+export PATH="$HOME/.optmem:$PATH"

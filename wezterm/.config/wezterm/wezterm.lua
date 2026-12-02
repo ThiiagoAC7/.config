@@ -21,11 +21,12 @@ config.warn_about_missing_glyphs = false
 config.enable_tab_bar = true
 config.tab_bar_at_bottom = true
 config.use_fancy_tab_bar = false
+config.tab_max_width = 16
 config.scrollback_lines = 5000
 
 local opacity = true
 if opacity then
-	config.window_background_opacity = 0.98
+	config.window_background_opacity = 0.9
 	-- not using bg image
 	-- config.window_background_image = ""
 	-- config.window_background_image_hsb = {

@@ -36,6 +36,19 @@ pull:
 status:
     rclone check {{local}} {{remote}} --one-way --exclude-from {{ignore_file}} --exclude ".git/**"
 
+# sync specific directories from local to google drive (deletes remote-only files)
+sync-dirs +dirs:
+    @printf "⚠️ WARNING: This will DELETE files on Google Drive inside %s that are not on your computer.\n" "{{dirs}}"
+    @printf "Are you sure you want to proceed? [y/N] "
+    @read ans; \
+    if [ "$ans" = "y" ] || [ "$ans" = "Y" ]; then \
+        for dir in {{dirs}}; do \
+            echo "syncing $dir..."; \
+            rclone sync "{{local}}/$dir" "{{remote}}/$dir" {{flags}}; \
+        done; \
+    else \
+        echo "Aborted."; \
+    fi
 
 # pull specific directories from google drive to local
 pull-dirs +dirs:

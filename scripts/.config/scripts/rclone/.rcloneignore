@@ -8,3 +8,4 @@ Makefile
 pixi.lock
 pixi.toml
 debug/
+data/
