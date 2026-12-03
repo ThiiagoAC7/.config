@@ -1,6 +1,6 @@
 local wezterm = require("wezterm")
 local session_manager = require("wezterm-session-manager/session-manager")
-local split = require("splits")
+local smart_splits = wezterm.plugin.require("https://github.com/smart-splits-nvim/backend-wezterm")
 
 local config = {}
 
@@ -131,17 +131,6 @@ local act = wezterm.action
 
 config.keys = {
 
-	-- move between split panes
-	split.split_nav("move", "h", wezterm),
-	split.split_nav("move", "j", wezterm),
-	split.split_nav("move", "k", wezterm),
-	split.split_nav("move", "l", wezterm),
-	-- resize panes
-	split.split_nav("resize", "h", wezterm),
-	split.split_nav("resize", "j", wezterm),
-	split.split_nav("resize", "k", wezterm),
-	split.split_nav("resize", "l", wezterm),
-
 	-- rename current tab
 	{
 		key = "t",
@@ -197,17 +186,17 @@ config.keys = {
 	-- sessions
 
 	-- -- Attach to unix domain
-	-- {
-	-- 	key = "a",
-	-- 	mods = "ALT",
-	-- 	action = act.AttachDomain("unix"),
-	-- },
-	--
-	-- {
-	-- 	key = "d",
-	-- 	mods = "ALT",
-	-- 	action = act.DetachDomain({ DomainName = "unix" }),
-	-- },
+	{
+		key = "a",
+		mods = "ALT",
+		action = act.AttachDomain("unix"),
+	},
+
+	{
+		key = "d",
+		mods = "ALT",
+		action = act.DetachDomain({ DomainName = "unix" }),
+	},
 
 	{
 		key = "r",
@@ -256,5 +245,13 @@ for i = 1, 9 do
 		end),
 	})
 end
+
+smart_splits.apply_to_config(config, {
+	direction_keys = { "h", "j", "k", "l" },
+	modifiers = {
+		move = "ALT",
+		resize = "ALT|SHIFT",
+	},
+})
 
 return config
