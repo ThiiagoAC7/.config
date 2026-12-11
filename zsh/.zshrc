@@ -52,6 +52,7 @@ alias v="nvim"
 alias vim="nvim"
 alias exp="open"
 alias py="python"
+alias y="yaz"
 
 ## exa
 alias l='exa --long --tree'

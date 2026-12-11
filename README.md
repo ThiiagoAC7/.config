@@ -5,6 +5,7 @@
 - Zsh with Oh-My-zsh / Starship theme
 - Notifications with Dunst, app launcher with Rofi, top bar with Polybar
 - [Neovim](https://github.com/ThiiagoAC7/nvim)
+- [Yazi](https://github.com/sxyazi/yazi) file manager with a title-search plugin
 - Gnome with extensions:
     - Top bar organizer
     - Vitals
