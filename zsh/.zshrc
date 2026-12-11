@@ -70,27 +70,10 @@ alias jg='just -g'
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
 
-
-### android studio
-
-export PATH="$PATH:/home/thiago/android-studio-2024.3.1.13-linux/android-studio/bin"
-export ANDROID_HOME=$HOME/Android/Sdk
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
-
-alias studio="nohup /home/thiago/android-studio-2024.3.1.13-linux/android-studio/bin/studio.sh > /dev/null 2>&1 &"
-
-
 # Load custom functions from .dotfiles/zsh/functions
 for file in $HOME/.dotfiles/zsh/functions/*.zsh; do
   [ -f "$file" ] && source "$file"
 done
-
-#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
-export SDKMAN_DIR="$HOME/.sdkman"
-[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
-
 
 # opencode
 export PATH=/home/thiago/.opencode/bin:$PATH

@@ -5,16 +5,15 @@ local smart_splits = wezterm.plugin.require("https://github.com/smart-splits-nvi
 local config = {}
 
 local color_schemes = {
-	"tokyonight_night",
 	"GruvboxDark",
 	"GruvboxDarkHard",
-	"rose-pine",
+	"Kanagawa Dragon",
 }
 
 config.color_scheme = color_schemes[3]
 
 config.window_decorations = "RESIZE"
-config.font = wezterm.font("Iosevka Nerd Font")
+config.font = wezterm.font("Iosevka NF")
 config.font_size = 15
 config.warn_about_missing_glyphs = false
 
@@ -26,7 +25,7 @@ config.scrollback_lines = 5000
 
 local opacity = true
 if opacity then
-	config.window_background_opacity = 0.9
+	config.window_background_opacity = 0.99
 	-- not using bg image
 	-- config.window_background_image = ""
 	-- config.window_background_image_hsb = {
