@@ -1,0 +1,34 @@
+[[mgr.prepend_keymap]]
+on = "s"
+run = "plugin title-search"
+desc = "Search files recursively by name (fzf, case-insensitive)"
+
+[[mgr.prepend_keymap]]
+on = "S"
+run = 'search --via=fd --args="-i"'
+desc = "Search files recursively by name (fd, case-insensitive)"
+
+[[mgr.prepend_keymap]]
+on = ["e","x","x"]
+run = "plugin lin-decompress -- --no-password"
+desc = "Extract hovered."
+
+[[mgr.prepend_keymap]]
+on = ["e","x","p"]
+run = "plugin lin-decompress"
+desc = "Extract hovered. Password"
+
+[[mgr.prepend_keymap]]
+on = ["e","x","a"]
+run = "plugin lin-decompress -- --no-hover --tabselect=all"
+desc = "Extract selected in all tabs"
+
+[[mgr.prepend_keymap]]
+on = ["e","x","A"]
+run = "plugin lin-decompress -- --tabselect=all"
+desc = "Extract selected in all tabs. Hovered included"
+
+[[mgr.prepend_keymap]]
+on = ["e","x","c"]
+run = "plugin lin-decompress -- --no-hover --tabselect=current"
+desc = "Extract selected in current tab only"

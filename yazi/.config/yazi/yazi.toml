@@ -1,0 +1,15 @@
+[mgr]
+ratio = [1,4,2]
+show_hidden = true
+sort_by = "mtime"
+linemode = "size_and_mtime"
+
+# [opener]
+# sioyek = [
+#     { run = 'sioyek "$@"', orphan = true, desc = "sioyek", for = "unix" },
+#     { run = 'sioyek "%1"', orphan = true, desc = "sioyek", for = "windows" }
+# ]
+# [open]
+# prepend_rules = [
+#     { mime = "application/pdf", use = "sioyek" }
+# ]

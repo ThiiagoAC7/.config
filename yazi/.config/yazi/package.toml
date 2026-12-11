@@ -1,0 +1,14 @@
+[[plugin.deps]]
+use = "ZimCodes/lin-decompress"
+rev = "f974efc"
+hash = "e4f0d667cee7d68f227ade2bf52d6b1c"
+
+[[flavor.deps]]
+use = "bennyyip/gruvbox-dark"
+rev = "619fdc5"
+hash = "d4c7003ec6dc4efd5d3a050d5c2f2575"
+
+[[flavor.deps]]
+use = "marcosvnmelo/kanagawa-dragon"
+rev = "b433f4a"
+hash = "b967c24a30350b1c5cd3a2ad5a7732e7"
